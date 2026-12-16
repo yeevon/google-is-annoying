@@ -1,0 +1,1 @@
+the app only uploads your own job leads file to your own Drive.
